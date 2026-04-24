@@ -1,0 +1,1683 @@
+@charset "UTF-8";
+/*---------------------------
+        　　共同部分
+----------------------------*/
+    *{
+        margin:0 ;
+        padding:0;
+        line-height: 1.8;
+}
+.for_SP{
+    display:none;
+}
+img{
+    max-width:100%;
+}
+body{
+    margin:0 auto;
+}
+.clearfix::after {
+	content: "";
+	display: block;
+	clear: both;
+} 
+body{
+    letter-spacing: 0.08em;
+    font-family:"游ゴシック","Yu-Gothic",sans-serif;
+    color:#543;
+}
+.wrapper{
+    max-width:1048px;
+    margin:0 auto;
+    padding:1em;
+}   
+
+#index h2{
+    margin-top:75px;
+    text-align: center;
+}
+.regular_width-margin{
+    width:80%;
+    max-width:1048px;
+    margin:auto;
+}
+section{
+    padding-bottom:60px;
+}
+h2{
+    text-align: center;
+}
+section{
+    padding:1em;
+}
+    h3{
+        text-align:center;
+        margin:50px auto;
+    }
+
+    h4{
+        text-align: center;
+        font-size:2em;
+        font-weight:normal;
+        letter-spacing: 0.15em;
+        padding:70px 0 40px;
+    }
+
+    h4::first-letter{
+        color:#ed7423;
+    }
+/*-----　上に戻るボタン　-----*/
+.page-top-button{
+    position: fixed;
+    right:5%;
+    bottom: 5%;
+    opacity:0;
+    visibility: hidden;
+}
+.page-top-button-img{
+    width:80px;
+    filter: drop-shadow(0 1px 2px #33333333); 
+}
+.active{
+    opacity:1;
+    visibility: visible;
+}
+/*-----------------------------
+            header
+----------------------------*/
+header{
+    background-color: #f7a95d;
+    height:190px;
+    padding:15px 30px 10px;
+}
+.headerwrapper{
+    max-width:1048px;
+    display: flex;
+    justify-content: space-between;
+    margin:auto;
+}
+/*  左上_ロゴ    */
+header h1{
+    padding-bottom:30px;
+    margin:20px;
+    margin-top:40px;
+    width:35%;
+    text-align: center;
+}
+header h1 img{
+    vertical-align: central;
+    width:25vw;
+    max-width:264px;
+}
+/*ヘッダー右側（情報）*/
+#headerright{
+    width:65%;
+}
+#headerupright{
+    display:flex;
+    flex-direction: column-reverse;
+    margin-top:10px;
+}
+#headerupright p{
+    font-size:14px;
+    margin-left:20px;
+    line-height:1.5em;
+    color:#641e17;
+    font-weight: 600;
+}
+#headerupright p{
+    font-size:12px;
+    line-height:1.8;
+    text-align: right;
+}
+.tel-desc span{
+    font-weight: 800;
+}
+.tel-desc{
+    text-align: right;
+}
+.header-tel{
+    text-decoration: none;
+    color:#fff;
+    font-size:24px;
+    transform:scale(1,1.2);
+    display: inline-block;
+    font-size:21px;
+    color:#641e17;
+}
+.footer-tel-link{
+    color:#641e17;
+    text-decoration: none;
+}
+#headerupright img{
+    margin-right:20px;
+}
+header .header-nav{
+    padding-top:10px;
+}
+header .header-nav ul{
+    display:flex;
+    align-items: stretch;
+}
+header .header-nav ul li{
+    padding-top: 20px;
+    list-style-type: none;
+    width:25%;
+    position: relative;
+}
+header .header-nav ul li a{
+    text-indent: 20px;
+    display:inline-block;
+    width:90%;
+    height:40px;
+    text-decoration: none;
+    font-size:14px;
+    font-weight:bold;
+    text-align: center;
+    color: #641e17;
+    margin-bottom:1em;
+
+
+}
+header .header-nav ul li a:hover{
+    opacity:0.7;
+}
+header .header-nav ul li::before{
+    content: "";
+    width:2px;
+    height:65px;
+    background-color: #fff;
+    position: absolute;
+    top: 5px;
+}
+/*---------------------------
+         トップページ
+----------------------------*/
+
+
+    /*メインビシュアル（キャッチコピー）*/
+.catchCopy{
+    max-width:662px;
+    width:70vw;
+}
+/*---------初めの説明----------*/
+
+/*水色の背景＋講師2人の写真*/
+#introduction{
+    margin:6% 0 0;
+    background-color:lightcyan;
+    position:relative;
+}
+#introduction img{
+    display: inline-block;
+    vertical-align: bottom;
+    position:absolute;
+    left:9vw;
+    bottom:0;
+}
+
+#introduction p.content{
+    margin-left:372px;
+    padding:50px 5vw;
+}
+.contentimg-wrapper{
+    margin:auto;
+    width:90%;
+    max-width:1200px;;
+    background-color:lightcyan;
+    object-fit: cover;
+    display: flex;
+}
+/*背景画像テキストブック*/
+.backtext{
+    background-image: url(image/description.png);
+    background-size:cover;
+    height:109px;
+    margin:auto;
+    padding:100px 0;
+    text-align: center;
+    line-height: 2em;
+    color:#641e17;
+}
+
+    .threepoint-content{
+        margin-bottom:40px;
+    }
+
+
+/*-------3つのポイント--------*/
+    
+ul#threepoint{
+    display:flex;
+    justify-content: space-around;
+    margin:0 auto;
+    padding:0;
+    margin-top:30px;
+    max-width: 900px;
+}
+#threepoint li{
+    list-style-type: none;
+    background-color:#f7a95d;
+    padding:0;
+    margin:0;
+    height:200px;
+}
+#threepoint li img{
+    width:200px;
+}
+#threepoint li a{
+    display: block;
+    position:relative;
+      top:-10px;
+    left:-10px;
+}
+#threepoint li a:hover{
+    top:0px;
+    left:0px;
+}
+
+
+/*------1.講師の腕が高い------*/
+#teacherisgood{
+    max-width:1048px;
+    margin:auto;
+}
+.teacherisgood h5{
+    margin-top:70px;
+    margin-left:1em;
+    font-size:18px;
+    color:#661e17;
+    font-weight: normal;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-indent: 1em;
+}
+.teacher1{
+    display:flex;
+    align-items: center;
+}
+.teacher-text{
+    width:68%;
+}
+.message{
+    background-color: #e8fcf5;
+    padding:30px;
+    font-size: 14px;
+    margin-bottom:2em;
+    color:#661e17;
+}
+.teacher-profile{
+    font-size: 14px;
+    position: relative;
+}
+.teacher-nameCareer-flex{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    align-items: baseline;
+}
+.teacher-flex p{
+    display: inline-block;
+}
+.wrapper-teacher-index .teacher-job{
+    margin-right:2em;
+}
+.wrapper-teacher-index .career{
+    margin-left:1.5em;
+}
+.wrapper-teacherimg{
+    max-width:220px;
+    width:27%;
+    margin-left:3%;
+    margin-right:3%;
+}
+
+.teacher-name{
+    font-size:16px;
+}
+.teacher-job{
+    font-size:12px;
+}
+.container-linkotherteachers{
+    transition: opacity .4s wase, color .4s ease;
+}
+.link-otherteachers{
+    color:#ff6d00;
+    text-decoration: none;
+    position: relative;
+    display: block;
+    margin:0 auto;
+    font-size: 16px;
+    border:#ff6d00 2px solid;
+    border-radius:50px;
+    overflow:hidden;
+    width:200px;
+    height: 30px;
+    padding:20px;
+    margin: 0 auto;
+}
+.link-otherteachers span{
+    position: relative;
+    display: block;
+    text-align: center;
+    transition: .2s ease .2s;
+}
+.link-otherteachers:hover {
+    color:#fff;
+    opacity:1;
+}
+.link-otherteachers:hover span{
+    color: #fff;
+}
+.link-otherteachers:before{
+    content:"";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:#ff6d00;
+    transition: transform .5s ease-in-out;
+    transform: scale(0,1);
+    border:#ff6d00 2px solid;
+    transform-origin: right;
+}
+.link-otherteachers:hover:before{
+    transform:scale(1,1);
+    transform-origin: left;
+}
+
+#otherteachers:hover{
+    color:#ff6d00;
+}
+/*------ 2.独自のステップ式 ------*/
+
+.icon-desc-row-wrapper{
+    display:flex;
+    justify-content: center;
+}
+.icon-desc-container{
+    vertical-align: top;
+    padding:20px;
+    border:3px solid #ace8e6;
+    border-radius:25px;
+    width:334px;
+    height:340px;
+    margin-bottom:30px;
+    margin-left:30px;
+}
+
+.icon-desc-container h5{
+    line-height: 2;
+    font-size:20px;
+}
+.marker{
+    background:linear-gradient(transparent 60%, #ffff7e 60%,#ffff7e 100%);
+}
+.icon-desc-wrapper{
+    text-align: center;
+    padding-top:25px;
+}
+div[class|="icon-image"]{
+    height:150px;
+    position: relative;
+}
+div[class|="icon-image"] img{
+    position: absolute;
+    display: inline-block;
+    top:50%;
+    left:50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+div[class|="icon-image"] .img-icon-hourglass{
+    width:50px;
+    left:20%;
+    transform:translateX(0) translateY(-50%);
+}
+div[class|="icon-image"] .img-icon-graph{
+    right:20%;
+    transform:translateX(0) translateY(-50%);
+    left:auto;
+}
+
+/*------　3.Web関連の別専門の内容も学べる　------*/
+div[class|="icon-image"] .img-icon-computer{
+    left:20%;
+    transform:translateX(0) translateY(-50%);
+}
+div[class|="icon-image"] .img-icon-pointer{
+    right:20%;
+    transform:translateX(0) translateY(-50%);
+    left:auto;
+}
+
+
+
+/*----------------------------
+           footer
+-----------------------------*/
+footer{
+    background-color:#f7a95d;
+    padding-bottom:20px;
+}
+.footerInfo-wrapper{
+    background-color:#f7a95d;
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    height:240px;
+    padding:10px 10px 0 25px;
+    margin:100px auto 0;
+    max-width:900px;
+}
+        /* footerのロゴ */
+    footer .logo{
+        margin-top:30px;
+        margin-right:30px;
+    }
+    footer .logo img{
+        width:25vw;
+    }
+
+        /* Footer 営業時間 */
+    .footer-table tr th,.footer-table tr td{
+        color:#3e1110;
+    }
+    .footer-table tr th{
+        padding-bottom:10px;
+        text-align: left;
+    }
+    .footer-table tr td{
+        padding:5px 2px;
+        text-align: center;
+    }
+        /* Footer お問い合わせ */
+    .footerContact-wrapper{
+        display: flex;
+        flex-direction: column;
+    }
+    .footer-mail-contact-wrapper{
+        display:flex;
+        border:2px solid #b24e18ad;
+        padding:15px 28px 7px;
+    }
+    a[href="inquiry.html"]{
+        text-decoration: none;
+    }
+    .footer-mail-contact{
+        padding-left:10px;
+        color:white;
+        text-decoration:none;
+        font-weight: 600;
+    }
+    .footerContact-wrapper a{
+        position: relative;
+        top:0;
+        left:0;
+    }
+    .footerContact-wrapper a:hover{
+        top:2px;
+        left:2px;
+    }
+    .footer-tel{
+        -webkit-text-color-decoration:#641e17;
+        transform:scale(1,1.2);
+        display: inline-block;
+        font-size:21px;
+        color:#641e17;
+        padding:20px 0;
+        text-align: center;
+        font-weight: 600;
+        text-decoration: none;
+    }
+    footer .copyright{
+        text-align: center;
+        color:#641e17;
+    }
+    
+
+
+/*-------------------------------------------------
+                2ページめ  学習スタイル
+ ------------------------------------------------*/
+#learningstyle h2{
+    width:80%;
+    margin:0 auto;
+}
+#learningstyle section p{
+    text-indent: 1em;
+}
+#learningstyle h4,#course h4{
+margin:20px auto 15px;    
+}
+#learningroom{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#learningroom div{
+    width: 50%;
+}
+.lobby img{
+    max-width:100%;
+}
+.lobby{
+    width:50%;
+    margin-left:45px;
+}
+#style .lobby{
+    text-indent: 0;
+}
+#learningstyle h5{
+    color:#f7750b;
+    text-align: center;
+    font-size:2em;
+    font-weight:600;
+    letter-spacing: 5px;
+    margin-top:0;
+}
+#teacher-intro{
+    max-width:1000px;
+    margin:auto;
+}
+#i-teach{
+    text-align: right;
+    margin-top:50px;
+    margin-bottom:0px;
+    width:90%;
+}
+#i-teach img{
+    width:30%;
+}
+.teacher-name{
+    position: relative;
+}
+.teacher-name-tanaka::before{
+    position:absolute;
+    content:url(image/circleorange.png);
+    z-index:-1;
+    left:0px;
+    top:0px;
+}
+.teacher-name-shikatani::before{
+    position:absolute;
+    content:url(image/circleyellowup.png);
+    z-index:-1;
+    display: inline-block;
+    width:200px;
+    left:0px;
+    top:-50px;
+}
+.teacher-name-shikatani::after{
+    position: absolute;
+    content: url(image/circleblue.png);
+    z-index:-1;
+    left:100px;
+    top:0;
+}
+.teacher-name-ootani::before{
+    position: absolute;
+    content:url(image/circlegreen.png);
+    z-index:-1;
+    left:-20px;
+}
+.teacher-name-ootani::after{
+    position: absolute;
+    content: url(image/circleyellowup.png);
+    left:200px;
+}
+
+.teacher{
+    display: flex;
+    align-items: center;
+}
+img.teacherimg{
+    width:  214px;
+    height: 277px;
+    object-fit: cover;
+    object-position:60%;
+}
+.teacher2 img.teacherimg{
+    object-position:60% 30%;
+}
+.teacher3 img.teacherimg{
+    object-position:60%;
+}
+.teacher-message {
+    background-color: #e8fcf5;
+    padding: 4%;
+}
+.teacher-name{
+    padding-left:40px;
+    margin-top:30px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.teacher p{
+    margin:10px;
+}
+.job{
+    text-align: right;
+    font-size:30px;
+    color:#aaa;
+}
+
+.fontsize14{
+    font-size:14px;
+}
+#learningstyle .teacher{
+    padding:30px;
+    max-width:800px;
+    margin-bottom:30px;
+}
+.teacher2{
+    margin-left:auto;
+}
+.teacher3{
+    margin-right:auto;
+}
+.teacher4{
+    margin-left:auto;
+    margin-bottom:0;
+}
+
+/*----------------------------------------------------
+　　　　         　3ページ目　コース
+----------------------------------------------------*/
+#course h2{
+    width:80%;
+    margin:auto;
+}
+#course h3,#inquiry h3,#access h3{
+    color:#ea6400;
+    font-size: 2em;
+    letter-spacing: 0.2em;
+}
+#course h5{
+    background-color: #ffac5a;
+    color:#ffffff;
+    border-radius: 30px;
+    width:80%;
+    max-width:350px;
+    padding:10px;
+    margin:70px auto 30px;
+    font-size:1.2em;
+    text-align: center;
+    font-weight:600;
+}
+
+#course h5::first-letter{
+    color:#fff;
+}
+#programmingcourse{
+    margin:70px auto 50px;
+}
+
+div.center{
+    text-align: center;
+    display:flex;
+    justify-content: center;
+    margin-top:80px;
+    margin-bottom:90px;
+    font-size:1.3em;
+    color:#ed7423
+}
+.course-center-empty{
+    height:14px;
+}
+.center span{
+    font-size:12px;
+    padding-top:8px;
+}
+#line{
+    width:80px;
+    border-bottom:dotted 1px #ed7423;
+    margin:10px;
+    margin-top:-10px;
+    margin-bottom:17px;
+}
+p.coursedes{
+    line-height: 2em;
+}
+#course h4{
+    position: relative;
+}
+.coursedes{
+    position: relative;
+}
+
+#course table{
+    margin:0 auto 70px;
+    max-width:500px;
+    border:none 0px;
+    width:80%;
+}
+#course table td,#course table th{
+    height:40px;
+}
+#course table td{
+    text-align: center;
+    border:none 0px;
+    width:70px;
+}
+#course table th{
+    text-align: left;
+    padding-left: 20px;
+    border:none 0px;
+    cursor: pointer;
+}
+#course table th:hover{
+    color:#543;
+    cursor: pointer;
+}
+
+#course table tr:nth-child(odd){
+    background-color: #ffffc1;
+}
+#course table details p{
+    font-weight: 400;
+    font-size:11pt;
+    display: block;
+    padding:30px;
+    margin:0;
+    text-indent:1em;
+}
+.detail{
+    font-weight:400;
+    font-size:14px;
+}
+
+
+#course th.nohover:hover{
+    color:black;
+}
+.brocher{
+    color:#534741;
+    padding:35px 41px;
+    margin:50px auto;
+    height:auto;
+    width:60%;
+    background-color: #fffcdc;
+    border:5px solid #eacaa4;
+    letter-spacing: 0px;
+}
+/*--------------------------------
+         4ページ目　inquiry
+ ---------------------------------*/
+
+#inquiry main{
+    margin:0 115px;
+}
+#inquiry main p{
+    text-align: center;
+    font-size:16px;
+}
+#inquiry h3,#access h3{
+    margin-top:70px;
+}
+#inquirytel{
+    margin:40px auto 20px;
+}
+
+#inquiry h5{
+    background-color: #89e7d4;
+    color:#ffffff;
+    border-radius: 30px;
+    width:310px;
+    padding:10px;
+    margin:0 auto 50px;
+    font-size:1.2em;
+    text-align: center;
+}
+
+h5#forminquiry{
+    margin:70px auto 50px;
+}
+
+#inquiry .contactPage-opentime span,#inquiry .contactPage-message span{
+    display: inline-block;
+    color:#333;
+}
+#inquiry main span{
+    color:red;
+}
+form{
+    margin:70px auto 30px;
+    width:520px;
+}
+form dt{
+    float:left;
+}
+form dt,form dd{
+    height:100px
+}
+form dt{
+    width:200px;
+}
+form dd{
+    text-align: right;
+    
+}
+form dd input{
+    border-radius: 15px;
+    outline:none;
+    border:#999 solid 1px;
+    width:300px;
+    height:30px
+}
+#privacycontent{
+    height:340px;
+    width:540px;
+    overflow: scroll;
+    margin:50px auto;
+    background-color:#eee;
+    padding: 50px;
+}
+#privacycontent h6{
+    font-size:16px;
+}
+#inquiry #privacycontent p{
+    text-align: left;
+    margin-bottom:20px;
+}
+#inquiry #privacycontent ul{
+    margin-bottom:20px;
+}
+label[for*="agree"]{
+    margin-top:100px;
+    margin-left:125px;
+}
+.comedate input{
+    width:100px
+}
+.comedate{
+    margin-top:230px;
+    margin-bottom:50px;
+}
+.comedate label{
+    margin-right: 100px;
+}
+.comedate dd{
+    margin:0
+}
+.comedate dd input{
+    margin-top:15px;
+}
+.comedate p{
+    width:800px;
+    text-align: left;
+    margin:20px 0px;
+}
+input[type*="submit"]{
+    appearance: none;;
+    -webkit-appearance: none;
+    margin:30px auto 70px;
+    background-color: #ff7b22;
+    color:#fff;
+    padding:40px 0;
+    font-size:1.5em;
+    width:272px;
+    border-radius: 70px;
+    font-family: "游ゴシック","Yu Gothic",sans-serif;
+    font-weight:400;
+    letter-spacing: 5px;
+    border:5px solid rgba(255,255,255,0.6);
+    outline: none;
+}
+input[type*="submit"]:hover{
+    cursor: pointer;
+    opacity:0.8;
+   
+}
+
+/*--------------------------------
+         5ページ目　access
+ ---------------------------------*/
+.iframe-map{
+    text-align: center;
+}
+.iframe-map iframe{
+    width:65%;
+    max-width:480px;
+    height:286px;
+    border:1px #ccc solid;
+}
+
+ /*-- 行き方の説明 --*/
+#access main{
+    padding:0 20px;
+}
+#access .way-desc-wrapper{
+    margin-top:72px;
+    margin-bottom:90px;
+}
+.title-way-desc{
+    width:70%;
+    margin:0 auto 17px;
+}
+.way-desc{
+    width:60%;
+    margin:auto;
+}
+/*-- 背景色水色の施設情報 --*/
+
+#access .basic-info-box{
+    background-color: #e8fcf5;
+    max-width: 760px;
+    margin:auto;
+    margin-bottom:110px;
+    color:#661e17;
+    padding:30px 0;
+}
+
+#access .basic-info{
+    display: flex;
+    justify-content: space-around;
+    padding:20px 90px;
+    font-size: 14px;
+}
+#access .basic-info .open-time{
+    display: flex;
+}
+#access .basic-info .flex-item{
+    display: flex;
+}
+.basic-info-item-upper{
+    padding-bottom:10px;
+}
+#access .basic-info dd{
+    max-width:200px;
+}
+#access .basic-info dt{
+    width:74px;
+    text-align: center;
+}
+#access .title-basic-info{
+    font-size:24px;
+    padding-left:66px;
+}
+
+/*--「お問い合わせはこちら」のBOX--*/
+
+#access main .contact-box{
+    background-color: #fffa6980;
+    width:200px;
+    height:96px;
+    margin:auto;
+    padding:32px;
+    box-shadow:  0 0 10px 0 #ffa602ad;
+    margin-bottom:116px;
+}
+#access .contact-box:hover{
+    opacity:0.7;
+    box-shadow: 0 0 5px 0 #ffa602ad;
+}
+#access main .contact-box-title{
+    color:#dd4f00;
+    margin-bottom:26px;
+}
+
+.contact-box p{
+    text-align: center;
+}
+#access a{
+    text-decoration: none;
+}
+.contact-box p img{
+    width:56px;
+}
+/*--最後の挨拶「心よりお待ちしております」--*/
+.empty{
+    max-width:373px;
+    width:36%;
+}
+.last-greeting{
+    font-family: '游明朝','Yu Mincho',YuMincho,'Hiragino Mincho Pro',serif;
+    font-size: 28px;
+    font-weight:600;
+}
+.last-greeting-text-wrapper{
+    display: flex;
+    border:#ea872d 4px solid;
+    border-radius: 80px;
+    background-color: #ffe2b0;
+    width:70%;
+    max-width:880px;
+    margin:auto;
+    margin-bottom:40px;
+    padding-top:32px;
+    padding-bottom:24px;
+    padding-right:30px;
+}
+.last-greeting-text-wrapper .caution{
+    font-size:12px;
+    color:#cc6305;
+}
+.last-greeting-wrapper{
+    position: relative;
+    margin:70px auto 0;
+    max-width:1200px;
+}
+.last-greeting-picture img{
+    max-width:372px;
+    width:36%;
+    position:absolute;
+    bottom:0;
+}
+#access .footerInfo-wrapper{
+    margin-top:0;
+}
+#access .empty-last{
+    height:40px;
+}
+/*=======================================================
+                        S P
+========================================================-*/
+@media screen and (max-width:768px){
+    /*--------------------
+            共通
+    --------------------*/
+    .for_PC{
+        display: none;
+    }
+    .for_SP{
+        display: block;
+    }
+    
+    h4{
+        font-size:22px;
+        padding:25px 0 15px;
+    }
+    p{
+        font-size:14px;
+    }
+    /* バーガーメニュー */
+    .burger-btn{
+        background:#f7aa5d;
+        width: 60px;      
+        height: 60px;      
+        position: fixed; 
+        border:#b24e18ad solid 1px;    
+        top:15px;
+        right:15px;
+        z-index: 4;
+        margin-right:0;
+        margin-left:auto;
+        cursor:pointer;
+    }
+    .active{
+        opacity:0.95;
+        display:block;
+        transition: ease-in;
+    }
+    .bar{
+        width:30px;
+        height:2px;
+        display: block;
+        position: absolute;
+        left: 50%;      
+        transform: translateX(-50%);      
+        background-color: #fff2c7;  
+    }
+    .bar-top{
+        top:17px;
+    }
+    .bar-mid{
+        top:50%;
+        transform: (-50%,-50%);
+    }
+    .bar-bottom{
+        bottom:17px;
+    }
+    /*上に戻るボタン*/
+    .page-top-button{
+        right:5%;
+        bottom:2%
+    }
+    .page-top-button-img{
+        width:50px;
+    }
+    /*ハンバーガーメニュー閉じる*/
+    .burger-btn.close{
+        box-shadow:none;
+        transition: .4s;
+    }
+    .burger-btn.close .bar-top{      
+        transform: translate(-50%,13px) rotate(45deg);      
+        transition: transform .3s;    
+      }    
+      .burger-btn.close .bar-mid{      
+        opacity: 0;       
+        transition: opacity .3s;    
+      }    
+      .burger-btn.close .bar-bottom{      
+      transform: translate(-50%,-11px) rotate(-45deg);      
+      transition: transform .3s;    
+      }
+
+    .bar_nav-wrapper{   
+       transform: translateY(-100%); 
+        width: 100vw;      
+        position: fixed;      
+        top: 0;  
+        left:0;             
+        z-index: 2;  
+        transition: .4s;
+      }
+      
+      .bar_nav-wrapper.slide-in{      
+        transform: translateY(0%);      
+        transition: .4s;     
+      } 
+      .bar_header-nav{        
+        width: 100%;        
+        height: 100%;        
+        background-color:#f7a95d; 
+        opacity: 0.95;       
+        z-index: 3;
+        padding:2.5h 0 2.5h;      
+      }   
+      .bar_nav-list{
+          padding-top:11vh;
+      }
+      .bar_nav-list li{
+          list-style-type: none;
+          padding:20px 0;
+          border-bottom:1px solid rgba(255, 255, 255, 0.493);
+          text-align: center;
+      }
+      .bar_nav-list li a{
+          text-decoration: none;
+          color:#641e17;
+      }
+      .bar_nav-item>a{
+          font-family: 'Poppins', sans-serif;
+          display: block;
+          cursor: pointer;
+          padding:10px 30px;
+          font-size: 21px;
+          font-weight: 200;
+          text-align: center;
+      }  
+      .bar_nav-list a{
+        font-family: 'Poppins', sans-serif;
+      }
+      a[class*="bar_nav-item-work"] p{
+        font-family: 'Poppins', sans-serif;
+      }
+      a.bar_nav-item-work-child{
+          display: block;
+        padding:10px 40px 0px;
+        font-size: 16px;
+        font-weight:600;
+        text-align: center;
+      }
+      a.bar_nav-item-work-child-child{
+        display:block;
+          font-family: 'Poppins', sans-serif;
+          font-size:15px;
+          padding: 10px 0 10px 35%;
+      }
+      a.bar_nav-item-work-child-child:last-of-type{
+          padding-bottom:0;
+      }
+      .bar_header-nav.bar_nav-list{        
+        display: block;        
+        position: absolute;        
+        top: 50%;        
+        left: 50%;        
+        transform: translate(-50%,-50%);        
+        text-align: center;      
+      }      
+      .bar_header-nav.bar_nav-item{        
+        margin-right: 0;        
+        margin-bottom: 40px;      
+      }
+      .bar_nav-wrapper.noscroll{
+        overflow: hidden;
+      }
+    /*---------header-----------*/
+    header{
+        height:auto;
+        padding:15px 10px 10px;
+    }
+    header .headerwrapper{
+        display:flex;
+        margin-right:auto;
+        margin-left:0;
+        padding-left:0;
+        width:45%;
+        align-items: center;
+        line-height:100px;
+    }
+    .headerwrapper .contact-box, .headerwrapper h1{
+        display: inline-block;
+        vertical-align: middle;
+    }
+    header>.headerwrapper>a{
+        text-decoration: none;
+        color:#fff;
+        letter-spacing: 0.1em;
+    }
+    header h1{
+        margin:0;
+        padding-bottom:0;
+        padding-left:10%;
+        padding-top:10px;
+    }
+    header h1 img{
+        padding-left:50%;
+    }
+    header .contact-box{
+        padding:10px 5px;
+        border:#b24e18ad solid 1px;  
+        width:20vw;
+    }
+    .container-header-mailImg{
+        width:50%;
+        margin:auto;
+    }
+    header .contact-box .container-header-mailImg img{
+        width:50%;
+    }
+  header .contact-box .contact-box-title{
+    margin-bottom:5px;
+    letter-spacing: 0;
+    font-size:10px;
+  }
+  #course h3, #inquiry h3, #access h3{
+      font-size:1.2em;
+      margin:50px auto 30px;
+  }
+    /*--------------------
+            index　SP
+    -------------------*/
+    #introduction{
+        background-color: transparent;
+        background-image: linear-gradient(rgba(255, 255, 255,0.4),rgba(200, 255, 255, 0.6)),url(image/back_laptop_green.jpg);
+        background-position:right;
+        background-repeat: no-repeat;
+        background-size:contain;
+    }
+    .contentimg-wrapper{
+        margin: auto;
+        max-width: 1200px;
+        background: none;
+        object-fit: cover;
+        display:flex;
+        width:auto;
+    }
+    #introduction img{
+        position:static;
+        width:auto;
+        margin-left: 7%;
+    }
+    .mainvisual-teachers{
+        width:40%;
+        vertical-align: bottom;
+        margin-top:50px;
+    }
+    .catchCopy_SP{
+        width:55%;
+        text-align: center;
+    }
+    .catchCopy_SP img{
+        width:90%;
+    }
+    #threepoint{
+        max-width:500px;
+        width:90%;
+        margin:auto;
+    }
+    /* 3つの特徴　リンク*/
+    ul#threepoint{
+        flex-flow:column;
+    }
+    #threepoint li{
+        background:none;
+        height:auto;
+        text-align: center;
+        padding:7px;
+    }
+    #threepoint li img{
+        box-shadow: 3px 3px #f7a95d;
+    }
+    #threepoint a{
+        top:-1px;
+        left:-1px;
+    }
+    /*
+    .title-3points img{
+        width:75%;
+    }
+    */
+    /*背景がテキストの写真の導入部分「ウェブ道場とは〜サポートします」*/
+    .backtext-title{
+        text-align: left;
+        width:83%;
+        margin:20px auto 10px;;
+    }
+    .backtext-title img{
+        filter: hue-rotate(75deg) brightness(0.9);
+    }
+    .backtext p{
+        font-size:13px;
+    }
+    .backtext{
+        padding: 30px 0 80px;
+    }
+    /*「ウェブ道場３つの特徴」*/
+    #index h3{
+        margin:30px;
+    }
+    /* トップページ　 << 講師の紹介 (講師の腕が高い) >>*/
+    .teacher1{
+        flex-direction: column-reverse;
+    }
+    .teacher-text{
+        width:auto;
+    }
+   .wrapper-teacherimg{
+       width:100%;
+       text-align: center;
+       margin-top:20px;
+       margin-left:0;
+       margin-bottom:20px;
+   }
+   .teacherisgood h5{
+       margin:0;
+       font-size:16px;
+
+   }
+   .desc-teacherisgood{
+       margin-bottom:30px;
+   }
+   .link-otherteachers{
+       text-align: right;
+       padding-right:30px;
+   }
+   .link-otherteachers p{
+    padding-right:30px;
+   }
+   .teacher-nameCareer-flex{
+       justify-content: space-around;
+   }
+   .teacher-name{
+       padding-left:0;
+   }
+   .wrapper-teacher-index.teacher-job{
+       text-align: right;
+       margin-right:0;
+   }
+   .message{
+       margin-bottom:0;
+   }
+   /*  独自のステップ式教材・Web関連の別専門の内容も学べる  */
+   .icon-desc-row-wrapper{
+       display: flex;
+       flex-direction: column;
+   }
+   .icon-desc-container{
+       height:auto;
+       width:230px;
+       margin:0 auto 30px;
+   }
+   .icon-description{
+       font-size:12px;
+   }
+   div[class|="icon-image"] .img-icon-hourglass{
+       left:12%;
+   }
+   div[class|="icon-image"] .img-icon-graph{
+       right:12%;
+   }
+   div[class|="icon-image"] .img-icon-computer{
+       left:5%;
+   }
+   div[class|="icon-image"] .img-icon-pointer{
+       right:8%;
+   }
+   /*-------footer---------*/
+   .footerInfo-wrapper-SP{
+       margin-top:70px;
+       display: flex;
+       justify-content: space-between;
+       padding:10px;
+   }
+   .footer-table-SP{
+       font-size:12px;
+       color:#3e1110;
+   }
+   .footer-table-SP th{
+       text-align: left;
+   }
+   /*footer 一列目*/
+   .footer-item1-SP{
+       padding-top:10px;
+       width:45%
+   }
+   .footer-item1-SP p{
+       margin-left:auto;
+       margin-right:auto;
+       text-align: center;
+       display: block;
+   }
+   .footerInfo-wrapper-SP .footer-tel{
+       padding:10px 0;
+       color:#641e17;
+       text-decoration: none;
+   }
+footer .footerInfo-wrapper-SP .logo img{
+    width:33vw;
+}
+.footer-item2-SP{
+    padding-top:20px;
+    width:45%;
+}
+   .footerInfo-wrapper-SP .contact-box-title{
+       color:#fff;
+   }
+   .footerInfo-wrapper-SP .footer-tel{
+       font-size:14px;
+   }
+   .footer-open-hour-SP{
+       display: flex;
+   }
+    /*--------------------------
+            学習スタイル　SP
+    ---------------------------*/
+    #learningstyle h2{
+        width:100%;
+    }
+    #learningroom{
+        flex-direction: column;
+    }
+    #learningroom div{
+        width:auto;
+        margin-bottom:50px;
+    }
+    .lobby{
+        text-align: center;
+        min-width: 200px;
+        margin-left:0;
+    }
+    #learningstyle h5{
+        font-size:1.5em;
+    }
+    #i-teach{
+        width:auto;
+        margin-right:5%;
+    }
+    #i-teach img{
+        min-width:200px;
+    }
+    #learningstyle .teacher{
+        padding:10px;
+    }
+    #learningstyle .career{
+        padding:15px;
+    }
+    .teacher:nth-of-type(odd){
+        flex-direction:column ;
+    }
+    .teacher:nth-of-type(even){
+        flex-direction:column-reverse;
+    }
+    .teacher-name-right{
+        text-align: left;
+    }
+    .teacher-name{
+        text-indent:1em;
+        position: relative;
+    }
+    .teacher p{
+        margin:10px 0;
+    }
+    .message{
+        font-size:14px;
+        padding:20px;
+    }
+    #learningstyle .career{
+        font-size:14px;
+    }
+    .jobright{
+        text-align: right;
+    }
+    /*--------------------------
+            course　SP
+    ---------------------------*/
+    #course h2{
+        width:100%;
+    }
+    #course h5{
+        font-size:1em;
+        padding:10px 0;
+    }
+    div.center{
+        flex-direction: column;
+    }
+    /*-----------------------
+            contact (inquiry)　SP
+    -----------------------*/
+    #inquiry main{
+        margin:0;
+        padding:0 7%;
+    }
+    #inquiry h5{
+        max-width:100%;
+        font-size:0.8em;
+        padding:2px;
+        margin:0 auto 20px;
+    }
+    #inquirytel{
+        width:70%;
+        margin-bottom:60px;
+    }
+    .comedate{
+        margin-top:50px;
+    }
+    form{
+        margin:50px auto 30px;
+        width:auto;
+    }
+    form dt,form dd{
+        float:none;
+        height:auto;
+    }
+    form dd {
+        margin-bottom:30px;
+    }
+    form dd input{
+        width:100%;
+        max-width:375px;
+    }
+    label[for*="agree"]{
+        margin-left:0;
+    }
+    #inquiry [type*="submit"]{
+        padding:20px 0;
+        font-size:1.2em;
+    }
+    #privacycontent{
+        height:200px;
+        width:auto;
+    }
+    /*スマホ用　footerお問い合わせリンク*/
+    .footer-mail-contact-container{
+        display:inline-block;
+        margin-bottom:20px;
+    }
+    .footer-mail-contact-wrapper{
+        padding:13px 20px 4px;
+    }
+    
+    /*------------------------
+            アクセス　SP
+    -------------------------*/
+    .title-way-desc{
+        width:85%;
+    }
+    .way-desc{
+        width:85%;
+    }
+    #access main .contact-box{
+        margin-bottom:50px;
+    }
+    #access .basic-info .flex-item{
+        flex-direction:column;
+    }
+    #access dl{
+        margin-right:0;
+        margin-left:0;
+    }
+    
+    #access .first-dl{
+        margin-bottom:20px;
+    }
+   #access .access-info-tel a{
+       text-decoration: none;
+       color:#661e17;
+   }
+    #access .last-greeting-text-wrapper{
+        border:none;
+        width:90%;
+        border-radius:0;
+        background-color: transparent;
+        justify-content: center;
+        padding-right:0;
+    }
+    #access .last-greeting{
+        text-align: center;
+    }
+    #access .last-greeting span{
+        display: inline-block;
+    }
+    #access .caution{
+        margin:30px auto 0;
+        width:70%;
+    }
+}
+
+/*　accessページの基本情報の部分だけ SP用 */
+
+@media screen and (max-width:600px){
+    #access .basic-info-box{
+        display: flex;
+        justify-content: center;
+        margin-bottom:50px;
+        width:calc(200px+30%);
+    }
+    #access .basic-info{
+        flex-direction:column;
+        padding:20px 0;
+    }
+    #access .basic-info dt{
+        text-align: left;
+        font-weight: 600;
+    }
+    #access .title-basic-info{
+        text-align: center;
+        padding:0;
+    }
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="谷町四丁目徒歩圏内にある真剣に学びたい人のためのWebデザイン＆プログラミングスクール。">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>【架空サイト】お問い合わせ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="inquiry">
+    <header> 
+        <div class="headerwrapper">
+        <!--SP用-->
+        <a href="inquiry.html">
+            <div class="contact-box for_SP">
+                <p class="container-header-mailImg"><img src="image/mail.png" alt=""></p>
+                <p class="contact-box-title">お問い合わせ</p>
+            </div>
+        </a>
+        <!--共同-->
+        <h1><a href="index.html"><img src="image/logo1.png" alt="ウェブ道場のロゴ"></a></h1>   
+        <!--PC用-->
+        <div id=headerright class="for_PC">
+            <div id=headerupright>
+                <div>
+                <p class="tel-desc">
+                    お気軽にお問合せください！<br>
+                    <span>電話受付：平日14-22時　休日9-19時</span>
+                </p>
+                </div>
+                <p>
+                    <a class="header-tel" href="tel:0120-345-6789">0120-345-6789</a>
+                </p>
+            </div><!--headerupright(電話情報) END -->
+            <nav class="header-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="learningstyle.html">学習スタイル</a></li>
+                    <li class="nav-item"><a href="course.html">コース</a></li>
+                    <li class="nav-item"><a href="inquiry.html">お問い合わせ</a></li>
+                    <li class="nav-item"><a href="access.html">アクセス</a></li>
+                </ul>
+            </nav>
+        </div><!--headerright（headerロゴ以外）END-->
+        </div>
+             <!--バーガーメニューSTART-->
+             <div class="bar_nav-wrapper for_SP">
+                 <nav class="bar_header-nav">
+                    <ul class="bar_nav-list">
+                        <li><a href="index.html">トップ</a></li>
+                        <li><a href="learningstyle.html">学習スタイル・</a><a href="learningstyle.html#fromotherteachers">講師紹介</a></li>
+                        <li><a href="course.html">コース</a></li>
+                        <li><a href="inquiry.html">お問い合わせ</a></li>
+                        <li><a href="access.html">アクセス</a></li>
+                    </ul>
+                 </nav>
+            </div>
+                <div class="burger-wrapper for_SP">
+                    <div class="burger-btn">
+                        <span class="bars">
+                            <span class="bar bar-top"></span>
+                            <span class="bar bar-mid"></span>
+                            <span class="bar bar-bottom"></span>
+                        </span>
+                    </div><!--burger-btn END -->
+                </div><!--burger-wrapper END -->
+            <!--バーガーメニューEND-->
+        
+    </header>
+<main>
+    <h3>お問い合わせ</h3>
+    
+    <h5>お電話によるお問い合わせ</h5>
+    <p class="contactPage-opentime">受付時間：平日14:00~22:00 <span>休日9:00~19:00</span></p>
+    <p class="contactPage-message">気になること、お気軽にご相談、<span>お問い合わせください！</span></p>
+    <p><img id=inquirytel src="image/tel.png" alt="ウェブデザインへの電話番号"></p>
+    
+    <h5 id="forminquiry">フォームによるお問い合わせ</h5>
+    <p>
+        以下の必要事項を入力し、確認ボタンを押してください。<br>
+        <span>*</span>がついた項目は、入力必須項目です。
+    </p>
+    
+    <form action="program.php" method="post">
+       <dl class="clearfix">
+           <label for="name">
+               <dt>名前<span>*</span></dt>
+               <dd><input id="name" type="text" name="your-name" required></dd>
+           </label>
+           <label for="furigana">
+                <dt>ふりがな<span>*</span></dt>
+                <dd><input id="furigana" type="text" name="furigana" required></dd>
+           </label>
+           <label for="tel">
+                <dt>電話番号</dt>
+                <dd><input id="tel" type="tel" name="tel"></dd>
+            </label>
+            <label>
+                <dt>メールアドレス<span>*</span></dt>
+                <dd><input type="email" name="email" required></dd>
+           </label>
+           <dt>お問い合わせ内容<span>*</span></dt>
+                <dd>
+                    <select name="inquiry-kind">
+                        <option value="" selected>選択してください</option>
+                        <option value="資料請求">資料請求</option>
+                        <option value="カウンセリング">相談予約（来校）</option>
+                        <option value="その他お問い合わせ">その他のお問い合わせ</option>
+                    </select>
+                </dd>
+                <dd><textarea name="content" cols="40" rows="10"></textarea></dd>
+            <div class=comedate>
+                    <dt>ご希望のご来場日時</dt>
+                
+                    <dd><label>第１希望日時</label><input type="datetime-local" name="firstdatetime"></dd>
+                    <dd><label>第２希望日時</label><input type="datetime-local" name="seconddatetime"></dd>
+                    <dd><label>第３希望日時</label><input type="datetime-local" name="thirddatetime" ></dd>
+            </div>
+        </dl>
+        <label for="agree">
+        <input type="checkbox" name="agree_privacy" value="agree" id="agree"　required>　プライバシーポリシーに同意する<span>*</span>
+        </label> 
+        <div id=privacycontent>
+            ウェブサイトは、株式会社〇〇（以下「当社」）の事業内容等を紹介するサイトです。
+
+            <h6>個人情報保護方針</h6>
+            <p>当社は、以下のとおり個人情報保護方針を定め、個人情報保護の仕組みを構築し、全従業員に個人情報保護の重要性の認識と取組みを徹底させることにより、個人情報の保護を推進致します。
+            </p>
+            <h6>個人情報の管理</h6>
+            <p>当社は、お客さまの個人情報を正確かつ最新の状態に保ち、個人情報への不正アクセス・紛失・破損・改ざん・漏洩などを防止するため、セキュリティシステムの維持・管理体制の整備・社員教育の徹底等の必要な措置を講じ、安全対策を実施し個人情報の厳重な管理を行ないます。
+            </p>
+            <h6>個人情報の利用目的</h6>
+            <p>本ウェブサイトでは、お客様からのお問い合わせ時に、お名前、e-mailアドレス、電話番号等の個人情報をご登録いただく場合がございますが、これらの個人情報はご提供いただく際の目的以外では利用いたしません。
+            お客さまからお預かりした個人情報は、当社からのご連絡や業務のご案内やご質問に対する回答として、電子メールや資料のご送付に利用いたします。
+            </p>
+            <h6>個人情報の第三者への開示・提供の禁止</h6>
+            <p>当社は、お客さまよりお預かりした個人情報を適切に管理し、次のいずれかに該当する場合を除き、個人情報を第三者に開示いたしません。</p>
+            <ul>
+                <li>お客さまの同意がある場合</li>
+                <li>お客さまが希望されるサービスを行なうために当社が業務を委託する業者に対して開示する場合</li>
+                <li>法令に基づき開示することが必要である場合</li>
+            </ul>
+            <h6>個人情報の安全対策</h6>
+            <p>当社は、個人情報の正確性及び安全性確保のために、セキュリティに万全の対策を講じています。</p>
+
+            <h6>ご本人の照会</h6>
+            <p>お客さまがご本人の個人情報の照会・修正・削除などをご希望される場合には、ご本人であることを確認の上、対応させていただきます。</p>
+
+            <h6>法令、規範の遵守と見直し</h6>
+            <p>当社は、保有する個人情報に関して適用される日本の法令、その他規範を遵守するとともに、本ポリシーの内容を適宜見直し、その改善に努めます。</p>
+
+            <h6>お問い合せ</h6>
+            <p>当社の個人情報の取扱に関するお問い合せは下記までご連絡ください。</p>
+
+            <address>
+                株式会社ウェブ道場<br>
+                〒540-0029<br>
+                大阪府中央区本町橋６０番
+            </address>
+        </div>
+        <p id=submit> <input type="submit" name="確認画面へ" value="入力内容の確認"></p>
+    </form>
+    <div class="page-top-button"><img class="page-top-button-img" src="image/backtotop.png"></div>
+</main>
+
+<footer>
+    <!--PC用-->
+    <div class="footerInfo-wrapper for_PC">
+        <p class="logo"><a href="index.html"><img src="image/logo-footer.png"></a></p>
+        <div>
+            <table class="footer-table">
+                <tr><th colspan="4">営業時間</th></tr>
+                <tr><td>平日</td><td>14:00<td>ー</td><td>22:00</td></tr>
+                <tr><td>休日</td><td>9:00</td><td>ー</td><td>22:00</td></tr>
+            </table>
+        </div>
+        <div class="footerContact-wrapper">
+            <p class="footer-tel"><a class="footer-tel-link" href="tel:0120-345-6789">0120-345-6789</a></p>
+            <a href="inquiry.html">
+                <div class="footer-mail-contact-wrapper">
+                    <div><img src="image/mail.png"></div> 
+                        <div class="footer-mail-contact">お問い合わせ</div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <!--SP用-->
+    <div class="footerInfo-wrapper-SP for_SP">
+        <div class="footer-item1-SP">
+            <p class="logo"><a href="index.html"><img src="image/logo-footer.png"></a></p>
+            <p class="footer-tel"> <a class="footer-tel-link" href="tel:0120-345-6789">0120-345-6789</a></p>
+        </div>
+        <div class="footer-item2-SP">
+            <a href="inquiry.html">
+                <div class="footer-mail-contact-container">
+                    <div class="footer-mail-contact-wrapper">
+                        <div><img src="image/mail.png"></div> 
+                            <div class="footer-mail-contact">お問い合わせ</div>
+                    </div>
+                </div>
+            </a>
+            
+            <!--<div class="footer-open-hour-SP">
+                <p>営業時間</p>-->
+            <table class="footer-table-SP">
+                
+                <tr><th colspan="4">営業時間</th></tr>
+                <tr><td>平日</td><td>14:00<td>ー</td><td>22:00</td></tr>
+                <tr><td>休日</td><td>9:00</td><td>ー</td><td>22:00</td></tr>
+            </table>
+            </div>
+        </div>
+    </div>
+    <p class="copyright"><small>&copy;Webdojo</small></p>
+      
+   </footer>  
+   
+   <script src="jquery-3.6.0.min.js"></script>
+   <script src="script.js"></script>
+    </body>
+</html>
